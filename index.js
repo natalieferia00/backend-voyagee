@@ -25,7 +25,9 @@ app.use('/api/documents', require('./routes/documents'));
 app.use('/api/budget', require('./routes/budget'));
 app.use('/api/maparuta', require('./routes/maparuta'));
 app.use('/api/listaviaje', require('./routes/listaviaje'));
-// 3. Conexión a DB
+app.use('/api/notifications', require('./routes/notifications'));
+app.use('/api/user', require('./routes/user'));
+
 mongoose.connect(process.env.MONGO_URI)
     .then(() => console.log("  Servidor Voyagee conectado a MongoDB"))
     .catch(err => console.error("  Error de conexión:", err));
